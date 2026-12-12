@@ -601,11 +601,31 @@
   .refs ol { margin: 0; padding-left: 22px; }
   .refs li { font-size: 0.82em; line-height: 1.5; color: #bbb; margin-bottom: 6px; }
 </style>
-  </head>
+  <style>
+#lang-switch{display:flex;gap:8px;justify-content:flex-end;padding:8px}
+#lang-switch button{background:#141414;color:#fff;border:1px solid #2c2c2c;border-radius:3px;padding:8px 16px;cursor:pointer}
+#lang-switch button[aria-pressed="true"]{color:#3399ff;border-color:#3399ff}
+.abstract{max-width:72ch;margin:0 auto 20px;text-align:left;line-height:1.75;color:#ddd;font-size:1.02em}
+.abstract p{margin:0 0 1em}.abstract[hidden]{display:none}
+</style>
+<style>
+.abs-wrap{text-align:center;margin:0 0 16px}
+.abs-toggle{background:transparent;color:#d4af37;border:1px solid #d4af37;border-radius:4px;padding:10px 26px;font-family:inherit;font-size:1em;font-weight:bold;text-transform:uppercase;letter-spacing:1.2px;cursor:pointer;transition:all .3s ease}
+.abs-toggle:hover{background:rgba(212,175,55,.1)}
+.abs-toggle::after{content:" \25BE"}.abs-toggle[aria-expanded="true"]::after{content:" \25B4"}
+#abs-body{margin:14px auto 22px;max-width:74ch;padding:20px 26px;background:#0b0b0b;border:1px solid #333;border-left:3px solid #d4af37;text-align:left}
+#abs-body[hidden]{display:none}
+#abs-body .abstract{font-family:Georgia,"Palatino Linotype","Book Antiqua",Palatino,"Times New Roman",serif;font-size:1.06em;line-height:1.8;color:#e4e4e4;text-align:justify;hyphens:auto;-webkit-hyphens:auto;margin:0;max-width:none}
+#abs-body .abstract p{margin:0 0 1em}#abs-body .abstract p:last-child{margin:0}
+#abs-body .abstract[hidden]{display:none}
+@media(max-width:480px){#abs-body{padding:14px 16px}#abs-body .abstract{font-size:1em;text-align:left}}
+</style>
+</head>
   <body>
 
   <header></header>
 
+  <div id="lang-switch"><button type="button" data-l="pl">PL</button><button type="button" data-l="en">EN</button></div>
   <nav id="top_menu">
     <img src="logo3.png" alt="Logo">
   </nav>
@@ -618,11 +638,16 @@
 
   <ul>
     <li><a href="index.html" class="back-btn">&larr; HOME</a></li>
-    <li><a href="xxMechanism (of Creation) - Creation Forward.html#1. Mechanism (of Creation) - Creation Forward">1. Mechanism (of Creation) - Creation Forward</a></li>
-	<li><a href="xxMechanism (of Creation) - Creation (Reverse Gravity).html#2. Mechanism (of Creation) - Creation (Reverse Gravity)">2. Mechanism (of Creation) - Creation (Reverse Gravity)</a></li>
-    <li><a href="xxCreation Live Forward - (Reverse Gravity) mechanism.html#3. Creation Live Forward - (Reverse Gravity)" class="current">3. Creation Live Forward - (Reverse Gravity) mechanism</a></li>
-    <li><a href="xxCreation and Collapse  Pathways.html#4. Creation and Collapse Pathways">4. Creation and Collapse  Pathways</a></li>
-    <li><a href="xxIdea GrapH.html#5. Idea GrapH">5. Idea GrapH</a></li>
+	
+	
+     	<!--   <li><a href="xxMechanism (of Creation) - Creation Forward.html#1. Mechanism (of Creation) - Creation Forward">1. Mechanism (of Creation) - Creation Forward</a></li>--> 
+        <!--	<li><a href="xxMechanism (of Creation) - Creation (Reverse Gravity).html#2. Mechanism (of Creation) - Creation (Reverse Gravity)">2. Mechanism (of Creation) - Creation (Reverse Gravity)</a></li>-->
+
+		
+    <li><a href="xxCreation Live Forward - (Reverse Gravity) mechanism.html#3. Creation Live Forward - (Reverse Gravity)" class="current">1. Creation & Collapse Forward Reverse mechanism</a></li>
+	<li><a href="xxCreation Forward - Reverse Energy Scale Ladder.html">2. Creation Forward - Reverse Energy Scale Ladder</a></li>
+       <!--  <li><a href="xxCreation and Collapse  Pathways.html#4. Creation and Collapse Pathways">3. Creation and Collapse  Pathways</a></li>--> 
+    <li><a href="xxIdea GrapH.html#5. Idea GrapH">3. Idea GrapH</a></li>
 	<li><a href="index.html#The Creation Mechanism video-en">VIDEO</a></li>
 	<a href="X1Mechanism for Halting Gravitational Collapse via Reverse Higgs Phase Transition.html" class="back-btn">FiNiTE CORE</a>
   </ul>
@@ -657,20 +682,34 @@
 
    <div id="3. Creation Live Forward - (Reverse Gravity)" class="monograph-box">
  
-    
+    <div class="abs-wrap"><button type="button" class="abs-toggle" id="abs-btn" aria-expanded="false" aria-controls="abs-body">Abstract</button></div>
+<div id="abs-body" hidden>
+<div class="abstract" lang="en">
+<p>This paper introduces the Creation / Collapse Mechanism as a conceptual Forward / Reverse sequence describing the emergence of matter and its transformation under extreme gravitational conditions.</p>
+<p>The Forward sequence outlines a progression from the Higgs field and fundamental particle interactions to quarks, nucleons, and the foundations of chemistry. It then considers how atoms and molecules can support increasingly complex structures, including biological systems, during a finite period of environmental and stellar stability referred to here as the Window of Life.</p>
+<p>The paper proposes that when the balance supporting a star is lost, gravitational collapse can drive matter away from the conditions that sustain ordinary atomic and chemical structures. In this Reverse sequence, increasing density changes the state of matter through processes associated with extreme astrophysical environments, including electron capture and the formation of neutron-rich matter. At still higher energy densities, further changes in the behavior of strongly interacting matter may become relevant.</p>
+<p>The central idea is to view the formation of complex matter and its transformation during gravitational collapse as two conceptually connected directions: a Forward progression toward chemical complexity and a Reverse progression toward increasingly extreme states of matter.</p>
+<p>This work presents a conceptual framework rather than an established physical law. The proposed correspondence between the Forward and Reverse sequences requires further theoretical development and comparison with established particle physics, nuclear physics, and relativistic models of gravitational collapse.</p>
+</div>
+<div class="abstract" lang="pl" hidden>
+<p>Niniejsza praca przedstawia Mechanizm Kreacji / Kolapsu jako koncepcyjną sekwencję w przód / wstecz, opisującą powstawanie materii i jej przekształcanie w ekstremalnych warunkach grawitacyjnych.</p>
+<p>Sekwencja w przód przedstawia drogę od pola Higgsa i oddziaływań cząstek elementarnych do kwarków, nukleonów i podstaw chemii. Następnie rozważa, jak atomy i cząsteczki mogą tworzyć coraz bardziej złożone struktury, w tym układy biologiczne, w skończonym okresie stabilności środowiskowej i gwiazdowej, nazwanym tutaj Oknem Życia.</p>
+<p>Praca proponuje, że gdy zostaje utracona równowaga podtrzymująca gwiazdę, kolaps grawitacyjny może wyprowadzić materię poza warunki, które podtrzymują zwykłe struktury atomowe i chemiczne. W tej sekwencji wstecznej rosnąca gęstość zmienia stan materii poprzez procesy związane z ekstremalnymi środowiskami astrofizycznymi, w tym wychwyt elektronów i powstawanie materii bogatej w neutrony. Przy jeszcze wyższych gęstościach energii istotne mogą stać się dalsze zmiany w zachowaniu materii silnie oddziałującej.</p>
+<p>Główną ideą jest spojrzenie na powstawanie złożonej materii i jej przekształcanie podczas kolapsu grawitacyjnego jako na dwa koncepcyjnie powiązane kierunki: rozwój w przód ku złożoności chemicznej oraz rozwój wstecz ku coraz bardziej ekstremalnym stanom materii.</p>
+<p>Praca przedstawia ramy koncepcyjne, a nie ustalone prawo fizyczne. Proponowana odpowiedniość między sekwencją w przód i wstecz wymaga dalszego rozwinięcia teoretycznego oraz porównania z uznaną fizyką cząstek, fizyką jądrową i relatywistycznymi modelami kolapsu grawitacyjnego.</p>
+</div>
+</div>
           <br><a href="https://doi.org/10.5281/zenodo.22229917" class="pdf-badge-btn">DOI</a>
-		   <h2>3. Creation Live Forward - (Reverse Gravity) mechanism (01.09.2026)</h2>  
+		   <h4>1. Creation and Collapse Forward Reverse mechanismm (01.09.2026)</h4>  
     
 
      <div class="image-container">
       <img src="xxCreation Live Forward - (Reverse Gravity)/-3-Creation Live Forward - (Reverse Gravity) mechanism.png" alt="Mechanism (of Creation) - Creation Forward">
     </div>
-    <div class="refs">
-      <h3>References</h3>
-      <p class="refs-note">Established results and background sources for the topics treated above. The hypotheses and interpretations in this paper are the author's own.</p>
-      <ol><li>Englert, F., Brout, R. (1964). Broken Symmetry and the Mass of Gauge Vector Mesons. <i>Physical Review Letters</i> 13, 321–323.</li><li>Higgs, P. W. (1964). Broken Symmetries and the Masses of Gauge Bosons. <i>Physical Review Letters</i> 13, 508–509.</li><li>Gross, D. J., Wilczek, F. (1973). Ultraviolet Behavior of Non-Abelian Gauge Theories. <i>Physical Review Letters</i> 30, 1343–1346.</li><li>Politzer, H. D. (1973). Reliable Perturbative Results for Strong Interactions? <i>Physical Review Letters</i> 30, 1346–1349.</li><li>Glashow, S. L. (1961). Partial-symmetries of weak interactions. <i>Nuclear Physics</i> 22, 579–588.</li><li>Weinberg, S. (1967). A Model of Leptons. <i>Physical Review Letters</i> 19, 1264–1266.</li><li>Fermi, E. (1934). Versuch einer Theorie der β-Strahlen. I. <i>Zeitschrift für Physik</i> 88, 161–177.</li><li>Chadwick, J. (1932). The existence of a neutron. <i>Proceedings of the Royal Society A</i> 136, 692–708.</li><li>Particle Data Group (2024). Review of Particle Physics. <i>Physical Review D</i> 110, 030001.</li><li>Dürr, S. et al. (2008). Ab Initio Determination of Light Hadron Masses. <i>Science</i> 322, 1224–1227.</li><li>Chandrasekhar, S. (1931). The Maximum Mass of Ideal White Dwarfs. <i>The Astrophysical Journal</i> 74, 81–82.</li><li>Fowler, R. H. (1926). On Dense Matter. <i>Monthly Notices of the Royal Astronomical Society</i> 87, 114–122.</li><li>Bethe, H. A. (1939). Energy Production in Stars. <i>Physical Review</i> 55, 434–456.</li></ol>
+    
+  <div class="image-container">
+      <img src="xxCreation Live Forward - (Reverse Gravity)/biblio.png" alt="Mechanism (of Creation) - Creation Forward">
     </div>
-
 	
     
 	
@@ -728,5 +767,25 @@
   </script>
 
   </div></div>
+<script>
+(function(){
+const D={"Creation-Collapse": "Kreacja-Kolaps", "← HOME": "← START", "← RETURN": "← POWRÓT", "VIDEO": "WIDEO", "FiNiTE CORE": "SKOŃCZONY RDZEŃ", "1. Creation & Collapse Forward Reverse mechanism": "1. Mechanizm Kreacji i Kolapsu w przód i wstecz", "1. Creation and Collapse Forward Reverse mechanism": "1. Mechanizm Kreacji i Kolapsu w przód i wstecz", "1. Creation and Collapse Forward Reverse mechanismm (01.09.2026)": "1. Mechanizm Kreacji i Kolapsu w przód i wstecz (01.09.2026)", "2. Creation Forward - Reverse Energy Scale Ladder": "2. Drabina skal energii: Kreacja w przód i wstecz", "2. Creation Forward - Reverse Energy Scale Ladder (28.11.2026)": "2. Drabina skal energii: Kreacja w przód i wstecz (28.11.2026)", "4. Idea GrapH": "4. Graf idei", "3. Idea GrapH": "3. Graf idei", "3. Creation and Collapse Pathways": "3. Ścieżki Kreacji i Kolapsu", "4. Creation and Collapse Pathways": "4. Ścieżki Kreacji i Kolapsu", "5. Idea GrapH": "5. Graf idei", "Abstract": "Streszczenie", "© 2026 Marcin Słowik | All Rights Reserved": "© 2026 Marcin Słowik | Wszelkie prawa zastrzeżone", "Note:": "Uwaga:", "this is a proposal that has not been verified yet.": "to propozycja, która nie została jeszcze zweryfikowana."},T=D[document.title]||document.title,EN=document.title;
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,k=n.nodeValue.trim().replace(/\s+/g,' ');if(D[k])nodes.push([n,n.nodeValue,D[k]]);}
+function set(l){
+ nodes.forEach(([n,en,pl])=>n.nodeValue=l==='pl'?pl:en);
+ document.querySelectorAll('.abstract').forEach(a=>a.hidden=a.lang!==l);
+ document.querySelectorAll('#lang-switch button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ document.documentElement.lang=l;document.title=l==='pl'?"Mechanizm Kreacji i Kolapsu - Marcin Słowik":EN;
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('#lang-switch button').forEach(b=>b.onclick=()=>set(b.dataset.l));
+let l='en';try{l=localStorage.getItem('lang')||'en'}catch(e){}set(l);
+})();
+</script>
+<script>
+(function(){var b=document.getElementById('abs-btn'),c=document.getElementById('abs-body');
+if(b&&c)b.onclick=function(){var o=c.hidden;c.hidden=!o;b.setAttribute('aria-expanded',o);};})();
+</script>
 </body>
   </html>
